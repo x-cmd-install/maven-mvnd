@@ -26,11 +26,11 @@ Total: **21,578** lines of code across **302** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.7 / 10**
+Overall score: **3.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/7 approved changesets -- score normalized to 0
+- **Code-Review** (2/10) — Found 2/9 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.0.6` (2026-05-30)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-30
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,453 · **Forks**: 256 · **Open issues**: 605 · **Contributors**: 76
+- **Stars**: 3,453 · **Forks**: 257 · **Open issues**: 605 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 1111 · **Open PRs**: 19 · **Closed issues**: 531 · **Open issues**: 74 · **Commits**: 1606
+- **Releases**: 45 · **Merged PRs**: 1117 · **Open PRs**: 17 · **Closed issues**: 531 · **Open issues**: 74 · **Commits**: 1609
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 54 | 11 | 1 | 3 | 26 |
-| last60d | 2026-10-01 | 0 | 135 | 11 | 5 | 5 | 86 |
-| 90d | 2026-09-01 | 0 | 176 | 11 | 8 | 5 | 113 |
-| last180d | 2026-06-03 | 0 | 272 | 14 | 9 | 5 | 180 |
-| 360d | 2025-12-05 | 3 | 366 | 18 | 18 | 9 | 227 |
-| last720d | 2024-12-10 | 5 | 542 | 19 | 47 | 20 | 347 |
+| 30d | 2026-11-01 | 0 | 60 | 9 | 1 | 3 | 29 |
+| last60d | 2026-10-02 | 0 | 141 | 9 | 5 | 5 | 89 |
+| 90d | 2026-09-02 | 0 | 182 | 9 | 8 | 5 | 116 |
+| last180d | 2026-06-04 | 0 | 278 | 12 | 9 | 5 | 183 |
+| 360d | 2025-12-06 | 3 | 372 | 16 | 18 | 9 | 230 |
+| last720d | 2024-12-11 | 5 | 546 | 17 | 47 | 20 | 350 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for maven-mvnd lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:19:03Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:28:02Z._
