@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 49 | 6 | 0 | 3 | 17 |
-| last60d | 2026-10-22 | 0 | 128 | 9 | 1 | 6 | 61 |
-| 90d | 2026-09-22 | 0 | 182 | 9 | 6 | 7 | 114 |
-| last180d | 2026-06-24 | 0 | 294 | 12 | 9 | 7 | 181 |
-| 360d | 2025-12-26 | 3 | 390 | 15 | 15 | 11 | 240 |
-| last720d | 2024-12-31 | 5 | 574 | 16 | 46 | 22 | 359 |
+| 30d | 2026-11-22 | 0 | 49 | 6 | 0 | 3 | 17 |
+| last60d | 2026-10-23 | 0 | 123 | 9 | 1 | 6 | 61 |
+| 90d | 2026-09-23 | 0 | 182 | 9 | 6 | 7 | 114 |
+| last180d | 2026-06-25 | 0 | 290 | 11 | 9 | 7 | 181 |
+| 360d | 2025-12-27 | 3 | 390 | 15 | 15 | 11 | 240 |
+| last720d | 2025-01-01 | 5 | 574 | 16 | 46 | 22 | 359 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for maven-mvnd lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:39:27Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:49:49Z._
