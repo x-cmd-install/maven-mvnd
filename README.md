@@ -42,45 +42,45 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `1.0.6` (2026-05-30)
+- **Latest**: `1.1.0` (2026-12-25)
 - **Last commit**: 2026-12-22
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,459 · **Forks**: 260 · **Open issues**: 607 · **Contributors**: 76
+- **Stars**: 3,458 · **Forks**: 260 · **Open issues**: 607 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 1153 · **Open PRs**: 19 · **Closed issues**: 532 · **Open issues**: 75 · **Commits**: 1626
+- **Releases**: 46 · **Merged PRs**: 1153 · **Open PRs**: 20 · **Closed issues**: 532 · **Open issues**: 75 · **Commits**: 1626
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 41 | 9 | 0 | 3 | 18 |
-| last60d | 2026-10-25 | 0 | 118 | 12 | 1 | 6 | 62 |
-| 90d | 2026-09-25 | 0 | 184 | 12 | 5 | 7 | 115 |
-| last180d | 2026-06-27 | 0 | 293 | 14 | 9 | 7 | 182 |
-| 360d | 2025-12-29 | 3 | 393 | 18 | 14 | 11 | 241 |
-| last720d | 2025-01-03 | 5 | 575 | 19 | 46 | 22 | 360 |
+| 30d | 2026-11-25 | 1 | 36 | 10 | 0 | 3 | 18 |
+| last60d | 2026-10-26 | 1 | 111 | 13 | 1 | 6 | 62 |
+| 90d | 2026-09-26 | 1 | 184 | 13 | 5 | 7 | 115 |
+| last180d | 2026-06-28 | 1 | 293 | 15 | 9 | 7 | 182 |
+| 360d | 2025-12-30 | 4 | 393 | 19 | 14 | 11 | 241 |
+| last720d | 2025-01-04 | 6 | 575 | 20 | 46 | 22 | 360 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [maven-mvnd-1.0.6-darwin-aarch64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-darwin-aarch64.tar.gz) | 22.5 MiB | `native/darwin/arm64` |
-| [maven-mvnd-1.0.6-darwin-aarch64.zip](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-darwin-aarch64.zip) | 22.6 MiB | `native/darwin/arm64` |
-| [maven-mvnd-1.0.6-darwin-amd64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-darwin-amd64.tar.gz) | 22.4 MiB | `native/darwin/x64` |
-| [maven-mvnd-1.0.6-darwin-amd64.zip](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-darwin-amd64.zip) | 22.5 MiB | `native/darwin/x64` |
-| [maven-mvnd-1.0.6-linux-aarch64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-aarch64.tar.gz) | 23.0 MiB | `native/linux/arm64` |
-| [maven-mvnd-1.0.6-linux-aarch64.zip](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-aarch64.zip) | 23.0 MiB | `native/linux/arm64` |
-| [maven-mvnd-1.0.6-linux-amd64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-amd64.tar.gz) | 23.2 MiB | `native/linux/x64` |
-| [maven-mvnd-1.0.6-linux-amd64.zip](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-linux-amd64.zip) | 23.2 MiB | `native/linux/x64` |
-| [maven-mvnd-1.0.6-src.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-src.tar.gz) | 377.0 KiB | `native/unknown` |
-| [maven-mvnd-1.0.6-src.zip](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-src.zip) | 811.5 KiB | `other` |
-| [maven-mvnd-1.0.6-windows-amd64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-windows-amd64.tar.gz) | 22.8 MiB | `native/win/x64` |
-| [maven-mvnd-1.0.6-windows-amd64.zip](https://github.com/apache/maven-mvnd/releases/download/1.0.6/maven-mvnd-1.0.6-windows-amd64.zip) | 22.9 MiB | `native/win/x64` |
+| [maven-mvnd-1.1.0-darwin-aarch64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-darwin-aarch64.tar.gz) | 23.5 MiB | `native/darwin/arm64` |
+| [maven-mvnd-1.1.0-darwin-aarch64.zip](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-darwin-aarch64.zip) | 23.5 MiB | `native/darwin/arm64` |
+| [maven-mvnd-1.1.0-darwin-amd64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-darwin-amd64.tar.gz) | 23.2 MiB | `native/darwin/x64` |
+| [maven-mvnd-1.1.0-darwin-amd64.zip](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-darwin-amd64.zip) | 23.3 MiB | `native/darwin/x64` |
+| [maven-mvnd-1.1.0-linux-aarch64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-aarch64.tar.gz) | 23.5 MiB | `native/linux/arm64` |
+| [maven-mvnd-1.1.0-linux-aarch64.zip](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-aarch64.zip) | 23.5 MiB | `native/linux/arm64` |
+| [maven-mvnd-1.1.0-linux-amd64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-amd64.tar.gz) | 23.5 MiB | `native/linux/x64` |
+| [maven-mvnd-1.1.0-linux-amd64.zip](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-linux-amd64.zip) | 23.5 MiB | `native/linux/x64` |
+| [maven-mvnd-1.1.0-src.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-src.tar.gz) | 426.0 KiB | `native/unknown` |
+| [maven-mvnd-1.1.0-src.zip](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-src.zip) | 926.4 KiB | `other` |
+| [maven-mvnd-1.1.0-windows-amd64.tar.gz](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-windows-amd64.tar.gz) | 23.5 MiB | `native/win/x64` |
+| [maven-mvnd-1.1.0-windows-amd64.zip](https://github.com/apache/maven-mvnd/releases/download/1.1.0/maven-mvnd-1.1.0-windows-amd64.zip) | 23.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -91,4 +91,4 @@ Install metadata for maven-mvnd lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:08:58Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:00:43Z._
