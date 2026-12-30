@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,457 · **Forks**: 261 · **Open issues**: 607 · **Contributors**: 76
+- **Stars**: 3,458 · **Forks**: 261 · **Open issues**: 607 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 1160 · **Open PRs**: 19 · **Closed issues**: 541 · **Open issues**: 66 · **Commits**: 1629
+- **Releases**: 46 · **Merged PRs**: 1160 · **Open PRs**: 20 · **Closed issues**: 541 · **Open issues**: 66 · **Commits**: 1629
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 43 | 8 | 0 | 2 | 14 |
-| last60d | 2026-10-30 | 1 | 104 | 12 | 1 | 5 | 51 |
-| 90d | 2026-09-30 | 1 | 185 | 12 | 5 | 7 | 111 |
-| last180d | 2026-07-02 | 1 | 291 | 14 | 9 | 7 | 185 |
-| 360d | 2026-01-03 | 4 | 400 | 18 | 14 | 11 | 244 |
-| last720d | 2025-01-08 | 6 | 580 | 19 | 48 | 20 | 362 |
+| 30d | 2026-11-30 | 1 | 40 | 9 | 0 | 2 | 14 |
+| last60d | 2026-10-31 | 1 | 103 | 13 | 1 | 5 | 51 |
+| 90d | 2026-10-01 | 1 | 184 | 13 | 5 | 7 | 111 |
+| last180d | 2026-07-03 | 1 | 289 | 15 | 9 | 7 | 185 |
+| 360d | 2026-01-04 | 4 | 400 | 19 | 14 | 11 | 244 |
+| last720d | 2025-01-09 | 6 | 579 | 20 | 48 | 20 | 360 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for maven-mvnd lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:13:16Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:24:33Z._
