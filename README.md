@@ -14,7 +14,7 @@ x install maven-mvnd
 
 ## Code insight
 
-Total: **23,528** lines of code across **302** files in the top 5 languages.
+Total: **23,529** lines of code across **302** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -26,13 +26,13 @@ Total: **23,528** lines of code across **302** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.9 / 10**
+Overall score: **4.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 2/9 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.1.0` (2026-12-25)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-31
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,458 · **Forks**: 261 · **Open issues**: 608 · **Contributors**: 76
+- **Stars**: 3,457 · **Forks**: 261 · **Open issues**: 608 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 1160 · **Open PRs**: 20 · **Closed issues**: 541 · **Open issues**: 67 · **Commits**: 1629
+- **Releases**: 46 · **Merged PRs**: 1162 · **Open PRs**: 19 · **Closed issues**: 541 · **Open issues**: 67 · **Commits**: 1631
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 39 | 9 | 0 | 3 | 14 |
-| last60d | 2026-11-01 | 1 | 103 | 13 | 1 | 6 | 51 |
-| 90d | 2026-10-02 | 1 | 184 | 13 | 5 | 8 | 111 |
-| last180d | 2026-07-04 | 1 | 289 | 15 | 9 | 8 | 185 |
-| 360d | 2026-01-05 | 4 | 400 | 19 | 14 | 12 | 244 |
-| last720d | 2025-01-10 | 6 | 579 | 20 | 48 | 21 | 360 |
+| 30d | 2026-12-02 | 1 | 41 | 8 | 0 | 3 | 16 |
+| last60d | 2026-11-02 | 1 | 103 | 12 | 0 | 6 | 53 |
+| 90d | 2026-10-03 | 1 | 186 | 12 | 5 | 8 | 113 |
+| last180d | 2026-07-05 | 1 | 290 | 14 | 9 | 8 | 187 |
+| 360d | 2026-01-06 | 4 | 401 | 18 | 14 | 12 | 246 |
+| last720d | 2025-01-11 | 6 | 581 | 19 | 48 | 21 | 361 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for maven-mvnd lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:20:35Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:53:26Z._

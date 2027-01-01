@@ -14,7 +14,7 @@ x install maven-mvnd
 
 ## 代码洞察
 
-合计: **23,528** 行代码（覆盖前 5 种语言、共 **302** 个文件）。
+合计: **23,529** 行代码（覆盖前 5 种语言、共 **302** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
@@ -26,13 +26,13 @@ x install maven-mvnd
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.9 / 10**
+总评分: **4.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 2/9 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Binary-Artifacts** (1/10) — binaries present in source code
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install maven-mvnd
 ## 发布
 
 - **最新版本**: `1.1.0` (2026-12-25)
-- **最近提交**: 2026-12-25
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 3,458 · **Fork**: 261 · **开放 issue**: 608 · **贡献者**: 76
+- **Star**: 3,457 · **Fork**: 261 · **开放 issue**: 608 · **贡献者**: 76
 
 ## 累计统计
 
-- **发布数**: 46 · **已合并 PR**: 1160 · **开放 PR**: 20 · **已关闭 issue**: 541 · **开放 issue**: 67 · **提交数**: 1629
+- **发布数**: 46 · **已合并 PR**: 1162 · **开放 PR**: 19 · **已关闭 issue**: 541 · **开放 issue**: 67 · **提交数**: 1631
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 39 | 9 | 0 | 3 | 14 |
-| last60d | 2026-11-01 | 1 | 103 | 13 | 1 | 6 | 51 |
-| 90d | 2026-10-02 | 1 | 184 | 13 | 5 | 8 | 111 |
-| last180d | 2026-07-04 | 1 | 289 | 15 | 9 | 8 | 185 |
-| 360d | 2026-01-05 | 4 | 400 | 19 | 14 | 12 | 244 |
-| last720d | 2025-01-10 | 6 | 579 | 20 | 48 | 21 | 360 |
+| 30d | 2026-12-02 | 1 | 41 | 8 | 0 | 3 | 16 |
+| last60d | 2026-11-02 | 1 | 103 | 12 | 0 | 6 | 53 |
+| 90d | 2026-10-03 | 1 | 186 | 12 | 5 | 8 | 113 |
+| last180d | 2026-07-05 | 1 | 290 | 14 | 9 | 8 | 187 |
+| 360d | 2026-01-06 | 4 | 401 | 18 | 14 | 12 | 246 |
+| last720d | 2025-01-11 | 6 | 581 | 19 | 48 | 21 | 361 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ maven-mvnd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:20:36Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:53:27Z._
